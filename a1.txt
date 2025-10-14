@@ -1,1 +1,5 @@
+ <<<<<<< HEAD
 hello master a1
+=======
+Hello a1
+>>>>>>> feature-4
